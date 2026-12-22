@@ -5,9 +5,8 @@ slack:
   product_support_channel:
   reporting:
     after_failed_attempts: 10
-    # Temporarily pause Slack reporting by using a window no hour can match.
-    start_hour: 17
-    end_hour: 8
+    start_hour: 8
+    end_hour: 17
 
 elastic:
   url: http://localhost:9200
